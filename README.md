@@ -29,9 +29,9 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 - OKAERI pairs as a Muse gadget. Its connection code is a Kotlin rewrite based on the [Muse Gadget SDK](https://github.com/meta/muse-gadget-sdk) (Apache-2.0).
 - **No SDK token is embedded.** Each user enters their own token and pairs only with their own Muse.
 - Credentials are encrypted with Android Keystore and stay on the device.
-- There are no ads and no analytics SDKs. See the [privacy policy](https://lab.sa-sa.ink/okaeri/privacy/) (Japanese).
+- There are no ads and no analytics SDKs. See the [privacy policy](https://lab.sa-sa.ink/okaeri/en/privacy/).
 
-Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is in Japanese.
+Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is in Japanese for now; English is being added.
 
 ## Status
 
@@ -39,11 +39,13 @@ Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later.
 
 I would like to share OKAERI on Google Play. First I am asking Meta whether the SDK Token Terms allow it: [meta/muse-gadget-sdk#1024](https://github.com/meta/muse-gadget-sdk/issues/1024).
 
-More about the app (Japanese): https://lab.sa-sa.ink/okaeri/
+More about the app: https://lab.sa-sa.ink/okaeri/en/
 
 ---
 
 ## 日本語
+
+![OKAERI の小さなお部屋](images/okaeri-ja.png)
 
 **「Museの待つ部屋に、帰りませんか？」**
 
