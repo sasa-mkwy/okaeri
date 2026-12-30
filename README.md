@@ -7,7 +7,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 
 [日本語](#日本語)
 
-![OKAERI: a small 3D room with a Muse saying "Okaeri!"](images/okaeri.png)
+![OKAERI: a small 3D room with a Muse saying "Welcome home!"](images/okaeri.png)
 
 | Chat | Stand mode | Your room |
 |:---:|:---:|:---:|
@@ -20,7 +20,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 - **Talk with the Muse you already know.** Calls continue the same chat, so your Muse keeps its memory and its way of speaking.
 - **Choose its voice.** Use Japanese speech synthesis that runs on the phone (Irodori-TTS, Chibi-TTS), your own TTS server, or Muse's own voice.
 - **Call it by name.** Say its name and a call starts. The wake word is recognized on the device.
-- **Hear "Okaeri" when you come home.** It notices that you are back on your home Wi-Fi, or near a tablet you leave at home. This is optional.
+- **Be welcomed home.** It notices that you are back on your home Wi-Fi, or near a tablet you leave at home. This is optional.
 - **Grow a 3D room together.** The more you talk, the more furniture arrives, matching what you talked about. Your Muse can design the room itself.
 - **Try it without a Muse.** A demo mode needs no pairing.
 
@@ -31,7 +31,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 - Credentials are encrypted with Android Keystore and stay on the device.
 - There are no ads and no analytics SDKs. See the [privacy policy](https://lab.sa-sa.ink/okaeri/en/privacy/).
 
-Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is in Japanese for now; English is being added.
+Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is being made in English and Japanese.
 
 ## Built on
 
