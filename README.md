@@ -7,7 +7,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 
 [日本語](#日本語)
 
-![OKAERI: a small 3D room with a Muse saying "Welcome home!"](images/okaeri.png)
+![OKAERI: a small 3D room with a Muse saying "Welcome back!"](images/okaeri.png)
 
 | Chat | Stand mode | Your room |
 |:---:|:---:|:---:|
@@ -20,7 +20,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 - **Talk with the Muse you already know.** Calls continue the same chat, so your Muse keeps its memory and its way of speaking.
 - **Choose its voice.** Use Japanese speech synthesis that runs on the phone (Irodori-TTS, Chibi-TTS), your own TTS server, or Muse's own voice.
 - **Call it by name.** Say its name and a call starts. The wake word is recognized on the device.
-- **Be welcomed home.** It notices that you are back on your home Wi-Fi, or near a tablet you leave at home. This is optional.
+- **Be welcomed back.** It notices that you are back on your home Wi-Fi, or near a tablet you leave at home. This is optional.
 - **Grow a 3D room together.** The more you talk, the more furniture arrives, matching what you talked about. Your Muse can design the room itself.
 - **Try it without a Muse.** A demo mode needs no pairing.
 
