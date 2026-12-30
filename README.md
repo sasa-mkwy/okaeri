@@ -33,9 +33,24 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 
 Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is in Japanese for now; English is being added.
 
+## Built on
+
+| Project | By | License |
+|---|---|---|
+| Muse Gadget SDK | Meta Platforms | Apache-2.0 |
+| Irodori-TTS v5, Semantic-DACVAE | Aratako | MIT |
+| irodori-cpu | Sakasegawa | Apache-2.0 |
+| speech.cpp | Sakasegawa | MIT |
+| Chibi-TTS, chibi-yomi | Simulacra | Apache-2.0 |
+| Vosk and its small Japanese model | Alpha Cephei | Apache-2.0 |
+| 3D-Speaker CAM++ (via sherpa-onnx) | Alibaba DAMO Academy, k2-fsa | Apache-2.0 |
+| three.js | three.js authors | MIT |
+
+The app itself lists every library it uses, with the license texts.
+
 ## Status
 
-**Not released yet, and there is nothing to download here.** This repository only introduces the project; it does not contain the source code.
+**A working prototype, tested only on my own phone and tablet.** It is not released yet, and there is nothing to download here. This repository only introduces the project; it does not contain the source code.
 
 I would like to share OKAERI on Google Play. First I am asking Meta whether the SDK Token Terms allow it: [meta/muse-gadget-sdk#1024](https://github.com/meta/muse-gadget-sdk/issues/1024).
 
