@@ -9,11 +9,17 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 
 ![OKAERI: a small 3D room with a Muse saying "Welcome back!"](images/okaeri.png)
 
+### It starts with “Look at this!”
+
+**Show your Muse photos, files and links while you talk.** Snap the inside of your fridge and ask what you could cook, or send an article and ask what it thinks. Pictures and files your Muse sends appear right on the call screen.
+
+![A call on a tablet: a photo of a plant shown to the Muse, its answer, and a picture it sent back](images/tablet-call.png)
+
 | Chat | Stand mode | Your room |
 |:---:|:---:|:---:|
 | <img src="images/phone-chat.png" width="240" alt="Chat screen"> | <img src="images/phone-stand.png" width="240" alt="Stand mode with the Muse in the middle"> | <img src="images/phone-room.png" width="240" alt="A 3D room and the call level"> |
 
-<sub>Screenshots are from the built-in demo mode.</sub>
+<sub>Screenshots are from the built-in demo mode. The call is a staged example.</sub>
 
 ## What it does
 
@@ -65,6 +71,14 @@ More about the app: https://lab.sa-sa.ink/okaeri/en/
 **「Museの待つ部屋に、帰りませんか？」**
 
 OKAERI は、自分の Muse と暮らすための非公式 Android アプリです。
+
+### 「これ見て！」から、話がはじまる
+
+通話しながら、写真もファイルも URL も見せられます。Muse から届いた絵やファイルも、通話画面でそのまま見られます。冷蔵庫の中を撮って、何を作れるか相談する。気になった記事を送って、感想を聞く。言葉で説明しにくいものも、見せれば、そこから話せます。
+
+![タブレットの通話画面。見せた植物の写真、Muse の返事、届いた絵](images/tablet-call-ja.png)
+
+### ほかにできること
 
 - **いつもの Muse と通話**：ふだんのチャットの続きとして話せるので、記憶も口調もそのままです。
 - **好きな声**：端末の中で動く Irodori-TTS や Chibi-TTS、自分の音声サーバー、Muse の公式の声から選べます。
