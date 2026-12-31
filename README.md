@@ -24,10 +24,13 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 ## What it does
 
 - **Talk with the Muse you already know.** Calls continue the same chat, so your Muse keeps its memory and its way of speaking.
-- **Choose its voice.** Use Japanese speech synthesis that runs on the phone (Irodori-TTS, Chibi-TTS), your own TTS server, or Muse's own voice.
+- **Choose its voice.** Several kinds of voices run on the phone itself: nonkiTTS, Phonon and Zonos3, plus Irodori-TTS and Chibi-TTS for Japanese. You can also use your own TTS server or Muse's own voice.
+- **Make a voice of your own.** With Zonos3, mix two voices and adjust things like age and brightness.
+- **React with emoji.** Your reactions reach your Muse, and its reactions show up on your messages.
+- **Use it in English or Japanese.** The screens, calls, voices and wake name work in both.
 - **Call it by name.** Say its name and a call starts. The wake word is recognized on the device.
 - **Be welcomed back.** It notices that you are back on your home Wi-Fi, or near a tablet you leave at home. This is optional.
-- **Grow a 3D room together.** The more you talk, the more furniture arrives, matching what you talked about. Your Muse can design the room itself.
+- **Grow a 3D room together.** The more you talk, the more presents arrive, with furniture that matches what you talked about. Your Muse can design the room itself.
 - **Try it without a Muse.** A demo mode needs no pairing.
 
 ## How it connects
@@ -37,7 +40,7 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 - Credentials are encrypted with Android Keystore and stay on the device.
 - There are no ads and no analytics SDKs. See the [privacy policy](https://lab.sa-sa.ink/okaeri/en/privacy/).
 
-Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later. The interface is being made in English and Japanese.
+Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later.
 
 ## Built on
 
@@ -48,8 +51,16 @@ Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later.
 | irodori-cpu | Sakasegawa | Apache-2.0 |
 | speech.cpp | Sakasegawa | MIT |
 | Chibi-TTS, chibi-yomi | Simulacra | Apache-2.0 |
-| Vosk and its small Japanese model | Alpha Cephei | Apache-2.0 |
+| nonkiTTS, sanoTTS-jp | kabayan, ayutaz | MIT |
+| Phonon 31M | Gradium | Apache-2.0 |
+| ZONOS3-Mini | Zyphra | Apache-2.0, MIT |
+| ggml | The ggml authors | MIT |
+| Open JTalk | HTS Working Group | BSD-3-Clause |
+| Vosk and its small Japanese and English models | Alpha Cephei | Apache-2.0 |
 | 3D-Speaker CAM++ (via sherpa-onnx) | Alibaba DAMO Academy, k2-fsa | Apache-2.0 |
+| tinyasr | dkaraush | Apache-2.0 |
+| Silero VAD | Silero Team | MIT |
+| ONNX Runtime | Microsoft | MIT |
 | three.js | three.js authors | MIT |
 
 The app itself lists every library it uses, with the license texts.
@@ -81,10 +92,12 @@ OKAERI は、自分の Muse と暮らすための非公式 Android アプリで�
 ### ほかにできること
 
 - **いつもの Muse と通話**：ふだんのチャットの続きとして話せるので、記憶も口調もそのままです。
-- **好きな声**：端末の中で動く Irodori-TTS や Chibi-TTS、自分の音声サーバー、Muse の公式の声から選べます。
+- **好きな声**：端末の中で動く nonkiTTS・Irodori-TTS・Chibi-TTS・Zonos3・Phonon（英語）、自分の音声サーバー、Muse の公式の声から選べます。Zonos3 では、2つの声を混ぜて自分だけの声も作れます。
+- **絵文字でリアクション**：付けたリアクションは Muse に伝わり、Muse からのリアクションも吹き出しに付きます。
+- **日本語と英語に対応**：画面も、通話も、声も、名前の呼びかけも、どちらの言葉でも使えます。
 - **名前を呼ぶと通話開始**：呼びかけの聞き取りは、端末の中だけで行います。
 - **帰ってきたら「おかえり」**：家の Wi-Fi に戻ったときや、家に置いた端末の近くに戻ったときに声をかけます（オンにした場合だけ）。
-- **話すほど育つ 3D のお部屋**：話した内容に合わせて家具が届きます。部屋を Muse に考えてもらうこともできます。
+- **話すほど育つ 3D のお部屋**：話した内容に合わせた家具が、包みに入って届きます。部屋を Muse に考えてもらうこともできます。
 - **デモモード**：Muse がなくても試せます。
 
 SDK トークンは埋め込んでいません。使う人が自分のトークンを入れ、自分の Muse とだけつなぎます。
