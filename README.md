@@ -15,11 +15,17 @@ OKAERI is an unofficial Android companion app that gives your own Muse a voice, 
 
 ![A call on a tablet: a photo of a plant shown to the Muse, its answer, and a picture it sent back](images/tablet-call.png)
 
+### It knows your voice
+
+**OKAERI learns your voice and tells you apart from other people.** When your Muse joins a chat with family or friends, it hears your words and theirs separately. Your voice is recognized on the device.
+
+![A call on a tablet: what two other people said, what you said and the Muse's answer, in separate bubbles](images/tablet-group.png)
+
 | Chat | Stand mode | Your room |
 |:---:|:---:|:---:|
 | <img src="images/phone-chat.png" width="240" alt="Chat screen"> | <img src="images/phone-stand.png" width="240" alt="Stand mode with the Muse in the middle"> | <img src="images/phone-room.png" width="240" alt="A 3D room and the call level"> |
 
-<sub>Screenshots are from the built-in demo mode. The call is a staged example.</sub>
+<sub>Screenshots are from the built-in demo mode. The calls are staged examples.</sub>
 
 ## What it does
 
@@ -88,6 +94,12 @@ OKAERI は、自分の Muse と暮らすための非公式 Android アプリで�
 通話しながら、写真もファイルも URL も見せられます。Muse から届いた絵やファイルも、通話画面でそのまま見られます。冷蔵庫の中を撮って、何を作れるか相談する。気になった記事を送って、感想を聞く。言葉で説明しにくいものも、見せれば、そこから話せます。
 
 ![タブレットの通話画面。見せた植物の写真、Muse の返事、届いた絵](images/tablet-call-ja.png)
+
+### あなたの声を覚えて、聞き分ける
+
+家族や友だちとのおしゃべりに Muse が加わっても、あなたの言葉とほかの人の言葉を、分けて受け取ります。声の聞き分けは、端末の中だけで行います。
+
+![タブレットの通話画面。ほかの人の言葉と自分の言葉、Muse の返事が、別々の吹き出しで並んでいます](images/tablet-group-ja.png)
 
 ### ほかにできること
 
