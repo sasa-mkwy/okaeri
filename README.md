@@ -64,6 +64,7 @@ Built with Kotlin, Jetpack Compose and three.js. Made for Android 8.0 and later.
 | Open JTalk | HTS Working Group | BSD-3-Clause |
 | Vosk and its small Japanese and English models | Alpha Cephei | Apache-2.0 |
 | 3D-Speaker CAM++ (via sherpa-onnx) | Alibaba DAMO Academy, k2-fsa | Apache-2.0 |
+| chibi-asr-v2, chibi-runtime | Simulacra | Apache-2.0 |
 | tinyasr | dkaraush | Apache-2.0 |
 | Silero VAD | Silero Team | MIT |
 | ONNX Runtime | Microsoft | MIT |
